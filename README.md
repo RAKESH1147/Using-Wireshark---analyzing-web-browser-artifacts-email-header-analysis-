@@ -57,9 +57,9 @@ flowchart TD
 ## OUTPUT:
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d6582047-88ba-47ca-8f56-6afc277f00e0" />
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/574eb272-6002-4fc0-982a-7aafb366ef55" />
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d8b09bfd-fe2c-444b-97f5-3bc3230aead8" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d14a8f19-8a33-45d1-830e-19a8a4245c6a" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/2837abcc-532f-4759-82f4-289c0d9752c6" />
 
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/aa16dbf1-5956-44bf-afc3-fe8f9d32289d" />
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/adbbf505-c393-447e-9973-3ee9419b0378" />
 
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/4ef2506b-bc87-4563-ae5e-641c7a5a5fb5" />
